@@ -1,0 +1,5 @@
+{
+  "name": "MLOps Sentinel",
+  "description": "A comprehensive MLOps monitoring dashboard for LLM performance tracking, cost analysis, and alerting, featuring AI-powered insight generation.",
+  "requestFramePermissions": []
+}
